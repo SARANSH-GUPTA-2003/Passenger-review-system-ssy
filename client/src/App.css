@@ -1,0 +1,168 @@
+/* Dark Phonk Theme with Royal and Stylish Elements */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #000000, #1a1a1a);
+}
+
+.App-header {
+  background: linear-gradient(135deg, #8a2be2, #ff1493, #ffd700);
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(138, 43, 226, 0.5);
+  border-bottom: 2px solid #ffd700;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+  color: #ffffff;
+}
+
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Add Review Form */
+.add-review {
+  background: rgba(138, 43, 226, 0.1);
+  border: 1px solid #8a2be2;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.3);
+}
+
+.add-review h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+.add-review form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-review input,
+.add-review select,
+.add-review textarea {
+  padding: 10px;
+  border: 1px solid #8a2be2;
+  border-radius: 5px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.add-review input:focus,
+.add-review select:focus,
+.add-review textarea:focus {
+  outline: none;
+  border-color: #ff1493;
+  box-shadow: 0 0 10px rgba(255, 20, 147, 0.5);
+}
+
+.add-review button {
+  padding: 12px;
+  background: linear-gradient(135deg, #8a2be2, #ff1493);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+.add-review button:hover {
+  background: linear-gradient(135deg, #ff1493, #ffd700);
+  box-shadow: 0 0 15px rgba(255, 20, 147, 0.8);
+}
+
+/* Review List */
+.review-list {
+  background: rgba(255, 20, 147, 0.1);
+  border: 1px solid #ff1493;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(255, 20, 147, 0.3);
+}
+
+.review-list h2 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+.review-list p {
+  color: #cccccc;
+  font-style: italic;
+}
+
+/* Review Cards */
+.review-card {
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #ffd700;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+}
+
+.review-card h3 {
+  color: #ff1493;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.rating {
+  color: #ffd700;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.review-card p {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.review-card small {
+  color: #cccccc;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .App-header h1 {
+    font-size: 2rem;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  .add-review,
+  .review-list {
+    padding: 15px;
+  }
+}
